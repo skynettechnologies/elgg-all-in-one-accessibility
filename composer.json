@@ -1,0 +1,21 @@
+{
+	"name": "skynettechnologies/allinoneaccessibility",
+	"type": "elgg-plugin",
+	"description": "Quick Web Accessibility Implementation with All In One Accessibility!",
+	"license": "MIT",
+	"keywords": ["elgg", "accessibility", "wcag", "ada", "All", "in", "One", "Accessibility"],
+	"homepage": "https://skynettechnologies.com",
+	"authors": [
+		{
+			"name": "Skynet Technologies USA LLC",
+			"email": "hello@skynettechnologies.com"
+		}
+	],
+	"support": {
+		"source": "https://github.com/skynettechnologies"
+	},
+	"conflict": {
+		"elgg/elgg": "<6.0",
+		"elgg/tinymce": "*"
+	}
+}
